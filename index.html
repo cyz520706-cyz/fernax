@@ -1,0 +1,2067 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="FERNAX - German Brand Heritage since 1990. Reliable building materials, sanitary ware, heating and plumbing solutions for Mongolia.">
+    <meta name="keywords" content="FERNAX, building materials, sanitary ware, heating systems, plumbing, Mongolia, German brand">
+    <meta name="robots" content="index, follow">
+    <meta http-equiv="Cache-Control" content="max-age=31536000, public">
+    <meta http-equiv="Expires" content="31536000">
+    <link rel="canonical" href="https://fernax.com">
+    <title>FERNAX - German Brand Heritage | Reliable Building Materials Solutions for Mongolia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-blue: #0055A4;
+            --dark-blue: #003366;
+            --light-blue: #E8F0F8;
+            --accent-gold: #C9A227;
+            --dark-gray: #1a1a2e;
+            --medium-gray: #4a4a5a;
+            --light-gray: #f5f5f7;
+            --white: #ffffff;
+            --border-color: #e0e0e5;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--dark-gray);
+            line-height: 1.6;
+            overflow-x: hidden;
+            font-display: swap;
+        }
+
+        /* Performance optimizations */
+        * {
+            will-change: auto;
+        }
+
+        .nav, .hero, .section {
+            will-change: transform;
+        }
+
+        /* Font loading optimization */
+        @font-face {
+            font-family: 'Inter';
+            font-style: normal;
+            font-weight: 400;
+            font-display: swap;
+            src: url(https://fonts.gstatic.com/s/inter/v12/UcCO3FwrK3iLTeHuS_fvQtMwCp50KnMw2boKoduKmMEVuLyfAZ9hjA.woff2) format('woff2');
+        }
+
+        @font-face {
+            font-family: 'Oswald';
+            font-style: normal;
+            font-weight: 400;
+            font-display: swap;
+            src: url(https://fonts.gstatic.com/s/oswald/v49/TK3iWkUHHAIjg75cFRf3bXL8LICs1_FvsUZiZQ.woff2) format('woff2');
+        }
+
+        /* Navigation */
+        .nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.08);
+        }
+
+        .nav-container {
+            max-width: 100%;
+            width: 100%;
+            margin: 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 40px;
+            min-height: 160px;
+            height: auto;
+            background-image: url('f.png');
+            background-size: 100% auto;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-family: 'Oswald', sans-serif;
+            font-weight: 700;
+            font-size: 28px;
+            color: var(--primary-blue);
+            text-decoration: none;
+            letter-spacing: 2px;
+        }
+
+        .logo-icon {
+            width: 140px;
+            height: 140px;
+            border-radius: 12px;
+            object-fit: contain;
+            display: block;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 8px;
+        }
+
+        .nav-menu a {
+            text-decoration: none;
+            color: #ffffff;
+            font-size: 18px;
+            font-weight: 800;
+            padding: 12px 20px;
+            border-radius: 8px;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+            text-shadow: 0 3px 6px rgba(0,0,0,0.5);
+        }
+
+        .nav-menu a::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(0, 85, 164, 0.1), transparent);
+            transition: left 0.6s ease;
+        }
+
+        .nav-menu a:hover::before {
+            left: 100%;
+        }
+
+        .nav-menu a:hover {
+            color: var(--accent-gold);
+            background: rgba(255,255,255,0.2);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .nav-toggle {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+            padding: 10px;
+        }
+
+        .nav-toggle span {
+            width: 25px;
+            height: 2px;
+            background: var(--dark-gray);
+            transition: 0.3s;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            background: linear-gradient(135deg, var(--dark-blue) 0%, var(--primary-blue) 50%, #0066CC 100%);
+            position: relative;
+            display: flex;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+
+        .hero-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 40px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-text {
+            color: white;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(255,255,255,0.15);
+            backdrop-filter: blur(10px);
+            padding: 10px 20px;
+            border-radius: 50px;
+            font-size: 13px;
+            font-weight: 500;
+            margin-bottom: 30px;
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+
+        .hero-badge svg {
+            width: 16px;
+            height: 16px;
+        }
+
+        .hero h1 {
+            font-family: 'Oswald', sans-serif;
+            font-size: 72px;
+            font-weight: 700;
+            line-height: 1.1;
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+        }
+
+        .hero-subtitle {
+            font-size: 20px;
+            font-weight: 300;
+            opacity: 0.9;
+            margin-bottom: 20px;
+        }
+
+        .hero-since {
+            font-size: 24px;
+            font-weight: 600;
+            color: var(--accent-gold);
+            margin-bottom: 30px;
+        }
+
+        .hero-description {
+            font-size: 17px;
+            line-height: 1.8;
+            opacity: 0.85;
+            margin-bottom: 40px;
+            max-width: 520px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 16px 32px;
+            border-radius: 8px;
+            font-size: 15px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            cursor: pointer;
+            border: none;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 50%;
+            transform: translate(-50%, -50%);
+            transition: width 0.6s, height 0.6s;
+        }
+
+        .btn:hover::before {
+            width: 300px;
+            height: 300px;
+        }
+
+        .btn:active {
+            transform: translateY(0);
+            transition: transform 0.1s ease;
+        }
+
+        .btn-primary {
+            background: var(--accent-gold);
+            color: var(--dark-gray);
+        }
+
+        .btn-primary:hover {
+            background: #E5B82A;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(201, 162, 39, 0.3);
+        }
+
+        .btn-secondary {
+            background: rgba(255,255,255,0.15);
+            color: white;
+            border: 2px solid rgba(255,255,255,0.3);
+            backdrop-filter: blur(10px);
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255,255,255,0.25);
+            border-color: rgba(255,255,255,0.5);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(255, 255, 255, 0.15);
+        }
+
+        .hero-visual {
+            position: relative;
+        }
+
+        .hero-image-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .hero-image-card {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(20px);
+            border-radius: 16px;
+            padding: 30px;
+            border: 1px solid rgba(255,255,255,0.15);
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .hero-image-card:hover {
+            background: rgba(255,255,255,0.15);
+            transform: translateY(-5px);
+        }
+
+        .hero-image-card:nth-child(2) {
+            transform: translateY(40px);
+        }
+
+        .hero-image-card:nth-child(4) {
+            transform: translateY(40px);
+        }
+
+        .hero-image-icon {
+            width: 60px;
+            height: 60px;
+            margin: 0 auto 15px;
+            background: linear-gradient(135deg, var(--accent-gold), #E5B82A);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .hero-image-card h3 {
+            color: white;
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+
+        .hero-image-card p {
+            color: rgba(255,255,255,0.7);
+            font-size: 12px;
+            margin-top: 5px;
+        }
+
+        /* Section Styles */
+        .section {
+            padding: 120px 40px;
+        }
+
+        .section-dark {
+            background: var(--dark-gray);
+            color: white;
+        }
+
+        .section-light {
+            background: var(--light-gray);
+        }
+
+        .section-white {
+            background: var(--white);
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 80px;
+        }
+
+        .section-label {
+            display: inline-block;
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--primary-blue);
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            margin-bottom: 20px;
+        }
+
+        .section-dark .section-label {
+            color: var(--accent-gold);
+        }
+
+        .section-title {
+            font-family: 'Oswald', sans-serif;
+            font-size: 48px;
+            font-weight: 600;
+            color: var(--dark-gray);
+            margin-bottom: 20px;
+            letter-spacing: 1px;
+        }
+
+        .section-dark .section-title {
+            color: white;
+        }
+
+        .section-subtitle {
+            font-size: 18px;
+            color: var(--medium-gray);
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .section-dark .section-subtitle {
+            color: rgba(255,255,255,0.7);
+        }
+
+        /* About Section */
+        .about-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+        }
+
+        .about-card {
+            background: white;
+            padding: 40px 30px;
+            border-radius: 16px;
+            text-align: center;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.06);
+            transition: all 0.3s ease;
+            border: 1px solid var(--border-color);
+        }
+
+        .about-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 60px rgba(0,0,0,0.1);
+        }
+
+        .about-icon {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 25px;
+            background: linear-gradient(135deg, var(--light-blue), var(--white));
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+        }
+
+        .about-card h3 {
+            font-size: 20px;
+            font-weight: 600;
+            margin-bottom: 15px;
+            color: var(--dark-gray);
+        }
+
+        .about-card p {
+            font-size: 14px;
+            color: var(--medium-gray);
+            line-height: 1.7;
+        }
+
+        /* History Section */
+        .history-section {
+            background: linear-gradient(135deg, var(--primary-blue), var(--dark-blue));
+            position: relative;
+            overflow: hidden;
+        }
+
+        .history-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 50%;
+            height: 100%;
+            background: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23ffffff' fill-opacity='0.03' fill-rule='evenodd'/%3E%3C/svg%3E");
+        }
+
+        .history-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+        }
+
+        .history-content {
+            color: white;
+        }
+
+        .history-year {
+            font-family: 'Oswald', sans-serif;
+            font-size: 120px;
+            font-weight: 700;
+            color: var(--accent-gold);
+            line-height: 1;
+            margin-bottom: 20px;
+        }
+
+        .history-content h3 {
+            font-size: 28px;
+            font-weight: 600;
+            margin-bottom: 25px;
+        }
+
+        .history-content p {
+            font-size: 16px;
+            line-height: 1.8;
+            opacity: 0.85;
+            margin-bottom: 20px;
+        }
+
+        .history-image {
+            position: relative;
+        }
+
+        .history-image-frame {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(20px);
+            border-radius: 20px;
+            padding: 40px;
+            border: 1px solid rgba(255,255,255,0.15);
+        }
+
+        .germany-map {
+            width: 100%;
+            height: 300px;
+            background: linear-gradient(135deg, rgba(255,255,255,0.05), rgba(255,255,255,0.1));
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        .location-pin {
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            background: var(--accent-gold);
+            border-radius: 50%;
+            animation: pulse 2s infinite;
+        }
+
+        .location-pin::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 40px;
+            height: 40px;
+            background: rgba(201, 162, 39, 0.3);
+            border-radius: 50%;
+            animation: pulse-ring 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+        }
+
+        @keyframes pulse-ring {
+            0% { transform: translate(-50%, -50%) scale(0.5); opacity: 1; }
+            100% { transform: translate(-50%, -50%) scale(2); opacity: 0; }
+        }
+
+        .location-label {
+            position: absolute;
+            background: white;
+            color: var(--dark-gray);
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 14px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+        }
+
+        .berlin-label {
+            top: 30%;
+            left: 60%;
+        }
+
+        /* Mission Section */
+        .mission-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 25px;
+        }
+
+        .mission-card {
+            background: white;
+            border-radius: 16px;
+            padding: 35px 30px;
+            text-align: center;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+        }
+
+        .mission-card:hover {
+            border-color: var(--primary-blue);
+            transform: translateY(-5px);
+        }
+
+        .mission-icon {
+            width: 70px;
+            height: 70px;
+            margin: 0 auto 20px;
+            background: var(--light-blue);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+        }
+
+        .mission-card h3 {
+            font-size: 18px;
+            font-weight: 600;
+            color: var(--dark-gray);
+            margin-bottom: 12px;
+        }
+
+        .mission-card p {
+            font-size: 14px;
+            color: var(--medium-gray);
+            line-height: 1.7;
+        }
+
+        /* Products Section */
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 15px 50px rgba(0,0,0,0.08);
+            transition: all 0.4s ease;
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 25px 70px rgba(0,0,0,0.12);
+        }
+
+        .product-image {
+            height: 200px;
+            background: linear-gradient(135deg, var(--light-blue), var(--white));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .product-image::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(0,85,164,0.05) 0%, transparent 70%);
+        }
+
+        .product-icon {
+            width: 100px;
+            height: 100px;
+            background: white;
+            border-radius: 25px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 40px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            position: relative;
+            z-index: 1;
+        }
+
+        .product-content {
+            padding: 30px;
+        }
+
+        .product-number {
+            font-family: 'Oswald', sans-serif;
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--primary-blue);
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+        }
+
+        .product-content h3 {
+            font-size: 22px;
+            font-weight: 600;
+            color: var(--dark-gray);
+            margin-bottom: 15px;
+        }
+
+        .product-content p {
+            font-size: 14px;
+            color: var(--medium-gray);
+            line-height: 1.7;
+            margin-bottom: 20px;
+        }
+
+        .product-list {
+            list-style: none;
+        }
+
+        .product-list li {
+            font-size: 13px;
+            color: var(--medium-gray);
+            padding: 8px 0;
+            border-bottom: 1px solid var(--border-color);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .product-list li:last-child {
+            border-bottom: none;
+        }
+
+        .product-list li::before {
+            content: '✓';
+            color: var(--primary-blue);
+            font-weight: 700;
+        }
+
+        /* Solutions Section */
+        .solutions-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 25px;
+        }
+
+        .solution-card {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(20px);
+            border-radius: 16px;
+            padding: 40px 30px;
+            text-align: center;
+            border: 1px solid rgba(255,255,255,0.15);
+            transition: all 0.3s ease;
+        }
+
+        .solution-card:hover {
+            background: rgba(255,255,255,0.15);
+            transform: translateY(-5px);
+        }
+
+        .solution-icon {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 25px;
+            background: linear-gradient(135deg, var(--accent-gold), #E5B82A);
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+        }
+
+        .solution-card h3 {
+            font-size: 18px;
+            font-weight: 600;
+            color: white;
+            margin-bottom: 12px;
+        }
+
+        .solution-card p {
+            font-size: 13px;
+            color: rgba(255,255,255,0.7);
+            line-height: 1.7;
+        }
+
+        /* Why Choose Section */
+        .why-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .why-card {
+            background: var(--dark-gray);
+            border-radius: 20px;
+            padding: 40px;
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .why-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 100px;
+            height: 100px;
+            background: linear-gradient(135deg, var(--primary-blue), transparent);
+            border-radius: 0 0 0 100%;
+            opacity: 0.3;
+        }
+
+        .why-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .why-number {
+            font-family: 'Oswald', sans-serif;
+            font-size: 60px;
+            font-weight: 700;
+            color: var(--primary-blue);
+            line-height: 1;
+            margin-bottom: 20px;
+        }
+
+        .why-card h3 {
+            font-size: 20px;
+            font-weight: 600;
+            color: white;
+            margin-bottom: 15px;
+        }
+
+        .why-card p {
+            font-size: 14px;
+            color: rgba(255,255,255,0.7);
+            line-height: 1.7;
+        }
+
+        /* Quality Section */
+        .quality-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .quality-content h3 {
+            font-family: 'Oswald', sans-serif;
+            font-size: 36px;
+            font-weight: 600;
+            color: var(--dark-gray);
+            margin-bottom: 25px;
+        }
+
+        .quality-content p {
+            font-size: 16px;
+            color: var(--medium-gray);
+            line-height: 1.8;
+            margin-bottom: 30px;
+        }
+
+        .quality-list {
+            list-style: none;
+        }
+
+        .quality-list li {
+            font-size: 15px;
+            color: var(--medium-gray);
+            padding: 15px 0;
+            border-bottom: 1px solid var(--border-color);
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .quality-list li:last-child {
+            border-bottom: none;
+        }
+
+        .quality-check {
+            width: 30px;
+            height: 30px;
+            background: var(--light-blue);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary-blue);
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+
+        .quality-visual {
+            background: linear-gradient(135deg, var(--primary-blue), var(--dark-blue));
+            border-radius: 20px;
+            padding: 50px;
+            text-align: center;
+            color: white;
+        }
+
+        .quality-badge {
+            width: 150px;
+            height: 150px;
+            margin: 0 auto 30px;
+            background: rgba(255,255,255,0.15);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 3px solid var(--accent-gold);
+        }
+
+        .quality-badge-inner {
+            width: 120px;
+            height: 120px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Oswald', sans-serif;
+            font-size: 14px;
+            font-weight: 600;
+            text-align: center;
+            line-height: 1.3;
+        }
+
+        .quality-visual h4 {
+            font-size: 24px;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .quality-visual p {
+            font-size: 14px;
+            opacity: 0.8;
+        }
+
+        /* Cooperation Section */
+        .cooperation-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .coop-card {
+            background: rgba(255,255,255,0.08);
+            backdrop-filter: blur(10px);
+            border-radius: 16px;
+            padding: 35px;
+            border: 1px solid rgba(255,255,255,0.1);
+            transition: all 0.3s ease;
+        }
+
+        .coop-card:hover {
+            background: rgba(255,255,255,0.12);
+            transform: translateY(-5px);
+        }
+
+        .coop-icon {
+            width: 60px;
+            height: 60px;
+            background: var(--accent-gold);
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+
+        .coop-card h3 {
+            font-size: 18px;
+            font-weight: 600;
+            color: white;
+            margin-bottom: 12px;
+        }
+
+        .coop-card p {
+            font-size: 14px;
+            color: rgba(255,255,255,0.7);
+            line-height: 1.7;
+        }
+
+        /* Vision Section */
+        .vision-content {
+            text-align: center;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .vision-quote {
+            font-family: 'Oswald', sans-serif;
+            font-size: 36px;
+            font-weight: 500;
+            color: var(--dark-gray);
+            line-height: 1.5;
+            margin-bottom: 40px;
+        }
+
+        .vision-quote span {
+            color: var(--primary-blue);
+        }
+
+        .vision-tagline {
+            display: inline-block;
+            background: var(--dark-gray);
+            color: white;
+            padding: 20px 40px;
+            border-radius: 10px;
+            font-family: 'Oswald', sans-serif;
+            font-size: 18px;
+            letter-spacing: 2px;
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--dark-gray);
+            color: white;
+            padding: 80px 40px 40px;
+        }
+
+        .footer-grid {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 60px;
+            margin-bottom: 60px;
+        }
+
+        .footer-brand .logo {
+            color: white;
+            margin-bottom: 25px;
+        }
+
+
+
+        .footer-brand p {
+            font-size: 14px;
+            color: rgba(255,255,255,0.7);
+            line-height: 1.8;
+            margin-bottom: 25px;
+        }
+
+        .footer-social {
+            display: flex;
+            gap: 12px;
+        }
+
+        .footer-social a {
+            width: 45px;
+            height: 45px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .footer-social a:hover {
+            background: var(--primary-blue);
+            transform: translateY(-3px);
+        }
+
+        .footer-column h4 {
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 25px;
+            color: white;
+        }
+
+        .footer-column ul {
+            list-style: none;
+        }
+
+        .footer-column li {
+            margin-bottom: 12px;
+        }
+
+        .footer-column a {
+            color: rgba(255,255,255,0.7);
+            text-decoration: none;
+            font-size: 14px;
+            transition: all 0.3s ease;
+        }
+
+        .footer-column a:hover {
+            color: var(--accent-gold);
+        }
+
+        .footer-bottom {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding-top: 40px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .footer-bottom p {
+            font-size: 14px;
+            color: rgba(255,255,255,0.5);
+        }
+
+        .footer-bottom-links {
+            display: flex;
+            gap: 30px;
+        }
+
+        .footer-bottom-links a {
+            color: rgba(255,255,255,0.5);
+            text-decoration: none;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .footer-bottom-links a:hover {
+            color: white;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1200px) {
+            .hero-content {
+                grid-template-columns: 1fr;
+                gap: 60px;
+            }
+
+            .hero h1 {
+                font-size: 56px;
+            }
+
+            .hero-visual {
+                max-width: 600px;
+                margin: 0 auto;
+            }
+
+            .about-grid,
+            .mission-grid,
+            .solutions-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .products-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .why-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .cooperation-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .footer-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-menu {
+                display: none;
+                position: absolute;
+                top: 160px;
+                left: 0;
+                right: 0;
+                background: white;
+                flex-direction: column;
+                padding: 20px;
+                box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+                z-index: 999;
+            }
+
+            .nav-menu.active {
+                display: flex;
+            }
+
+            .nav-menu a {
+                padding: 15px 20px;
+                font-size: 16px;
+            }
+
+            .nav-toggle {
+                display: flex;
+                z-index: 1000;
+            }
+
+            .section {
+                padding: 80px 20px;
+            }
+
+            .hero {
+                min-height: auto;
+                padding: 120px 0 80px;
+            }
+
+            .hero-content {
+                padding: 0 20px;
+            }
+
+            .hero h1 {
+                font-size: 36px;
+                line-height: 1.2;
+            }
+
+            .hero-subtitle {
+                font-size: 16px;
+            }
+
+            .hero-description {
+                font-size: 15px;
+                line-height: 1.7;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+            }
+
+            .btn {
+                width: 100%;
+                justify-content: center;
+                padding: 18px 32px;
+                font-size: 16px;
+            }
+
+            .hero-image-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 15px;
+            }
+
+            .hero-image-card {
+                padding: 20px;
+            }
+
+            .section-title {
+                font-size: 32px;
+                line-height: 1.2;
+            }
+
+            .section-subtitle {
+                font-size: 16px;
+                line-height: 1.6;
+            }
+
+            .about-grid,
+            .mission-grid,
+            .solutions-grid,
+            .products-grid,
+            .why-grid,
+            .cooperation-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .about-card,
+            .mission-card,
+            .solution-card,
+            .product-card,
+            .why-card,
+            .coop-card {
+                padding: 30px 25px;
+            }
+
+            .history-grid,
+            .quality-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .history-year {
+                font-size: 80px;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                gap: 20px;
+                text-align: center;
+            }
+
+            /* Touch target optimization */
+            a, button {
+                min-height: 44px;
+                min-width: 44px;
+            }
+
+            .footer-social a {
+                width: 50px;
+                height: 50px;
+            }
+        }
+
+        /* Additional responsive breakpoints */
+        @media (max-width: 480px) {
+            .nav-container {
+                padding: 0 20px;
+            }
+
+            .logo-icon {
+                width: 120px;
+                height: 120px;
+            }
+
+            .hero h1 {
+                font-size: 28px;
+            }
+
+            .section-title {
+                font-size: 28px;
+            }
+
+            .section {
+                padding: 60px 20px;
+            }
+
+            .hero-image-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-image-card:nth-child(2),
+            .hero-image-card:nth-child(4) {
+                transform: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-container">
+            <a href="#" class="logo">
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#solutions">Solutions</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#quality">Quality</a></li>
+                <li><a href="#cooperation">Cooperation</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-toggle" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="hero-badge">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                    German Brand Heritage
+                </div>
+                <h1>FERNAX</h1>
+                <p class="hero-since">Since 1990</p>
+                <p class="hero-subtitle">Reliable Building Materials Solutions for Mongolia</p>
+                <p class="hero-description">Premium German-engineered building materials, sanitary ware, heating systems, and plumbing solutions. Trusted by projects across residential, commercial, and industrial sectors in Mongolia.</p>
+                <div class="hero-buttons">
+                    <a href="#products" class="btn btn-primary">
+                        View Products
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        Contact Us
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-image-grid">
+                    <div class="hero-image-card">
+                        <div class="hero-image-icon">🚿</div>
+                        <h3>Sanitary Ware</h3>
+                        <p>Premium bathroom solutions</p>
+                    </div>
+                    <div class="hero-image-card">
+                        <div class="hero-image-icon">🔧</div>
+                        <h3>Plumbing</h3>
+                        <p>Complete piping systems</p>
+                    </div>
+                    <div class="hero-image-card">
+                        <div class="hero-image-icon">❄️</div>
+                        <h3>Heating</h3>
+                        <p>Central heating systems</p>
+                    </div>
+                    <div class="hero-image-card">
+                        <div class="hero-image-icon">🏗️</div>
+                        <h3>Engineering</h3>
+                        <p>Project supply solutions</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section section-white" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">About Us</span>
+                <h2 class="section-title">About FERNAX</h2>
+                <p class="section-subtitle">A comprehensive building materials brand for modern construction systems, founded in Germany and serving Mongolia with reliability and excellence.</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="about-icon">🏢</div>
+                    <h3>Brand Heritage</h3>
+                    <p>Founded in Berlin, Germany in 1990, FERNAX has established itself as a professional building materials brand with German precision and reliability.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">🎯</div>
+                    <h3>Core Focus</h3>
+                    <p>Specialized in building materials, sanitary ware, HVAC systems, plumbing solutions, and engineering project supplies for diverse construction needs.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">🌍</div>
+                    <h3>Local Presence</h3>
+                    <p>With established operations in Ulaanbaatar, Mongolia, we provide localized service, storage, sales, and comprehensive after-sales support.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">🤝</div>
+                    <h3>Partnership</h3>
+                    <p>Serving residential, commercial, educational, healthcare, hospitality, and industrial projects with long-term reliability and trust.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mongolia Focus Section -->
+    <section class="section section-light">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Market Focus</span>
+                <h2 class="section-title">Solutions for Mongolia</h2>
+                <p class="section-subtitle">Understanding Mongolia's unique climate and construction requirements, FERNAX delivers tailored building materials solutions.</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="about-icon">❄️</div>
+                    <h3>Low-Temperature Stability</h3>
+                    <p>Products designed to withstand Mongolia's extreme winter conditions with reliable performance in sub-zero temperatures.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">💧</div>
+                    <h3>Safe Water Systems</h3>
+                    <p>Secure plumbing and drainage solutions ensuring clean water supply and proper waste management for all building types.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">🔥</div>
+                    <h3>Reliable Heating</h3>
+                    <p>Efficient and dependable heating systems critical for Mongolia's cold climate, keeping buildings warm and comfortable.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">🛠️</div>
+                    <h3>Durable & Beautiful</h3>
+                    <p>Sanitary products combining durability, aesthetic appeal, and ease of maintenance for modern living spaces.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- History Section -->
+    <section class="section history-section" id="history">
+        <div class="container">
+            <div class="history-grid">
+                <div class="history-content">
+                    <div class="history-year">1990</div>
+                    <h3>Our History</h3>
+                    <p>FERNAX was established in Berlin, Germany in 1990. German manufacturing and European building systems have long been recognized for their precision, practicality, and reliability.</p>
+                    <p>From the beginning, FERNAX positioned itself in the building materials and building systems sector, focusing on product quality, structural design, installation convenience, and long-term value.</p>
+                    <p>As the market evolved, FERNAX expanded from single building material products to comprehensive solutions including sanitary ware, piping, HVAC, plumbing, and engineering supplies.</p>
+                    <p>After entering the Mongolian market, FERNAX established product combinations and service systems better suited to local climate conditions, construction practices, and customer needs.</p>
+                </div>
+                <div class="history-image">
+                    <div class="history-image-frame">
+                        <div class="germany-map">
+                            <div class="location-pin"></div>
+                            <div class="location-label berlin-label">Berlin, Germany</div>
+                            <svg width="200" height="200" viewBox="0 0 200 200" fill="none">
+                                <circle cx="100" cy="100" r="80" stroke="rgba(255,255,255,0.3)" stroke-width="2"/>
+                                <circle cx="100" cy="100" r="60" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+                                <circle cx="100" cy="100" r="40" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+                            </svg>
+                        </div>
+                        <p style="color: rgba(255,255,255,0.7); text-align: center; margin-top: 20px; font-size: 14px;">Headquarters: Berlin, Germany</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission Section -->
+    <section class="section section-white">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Our Mission</span>
+                <h2 class="section-title">Our Mission</h2>
+                <p class="section-subtitle">To provide reliable, practical, and stable building materials and system solutions for the Mongolian construction market.</p>
+            </div>
+            <div class="mission-grid">
+                <div class="mission-card">
+                    <div class="mission-icon">✓</div>
+                    <h3>Quality</h3>
+                    <p>Select stable, reliable products suitable for long-term use with proven durability and performance.</p>
+                </div>
+                <div class="mission-card">
+                    <div class="mission-icon">🔲</div>
+                    <h3>System</h3>
+                    <p>Provide complete solutions from products to accessories, from retail to engineering project support.</p>
+                </div>
+                <div class="mission-card">
+                    <div class="mission-icon">💬</div>
+                    <h3>Service</h3>
+                    <p>Focus on pre-sales consultation, warehouse supply, project coordination, and after-sales support.</p>
+                </div>
+                <div class="mission-card">
+                    <div class="mission-icon">🤝</div>
+                    <h3>Trust</h3>
+                    <p>Build long-term cooperative relationships with customers, distributors, and engineering partners.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="section section-light" id="products">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Product Range</span>
+                <h2 class="section-title">Our Product Systems</h2>
+                <p class="section-subtitle">Comprehensive building materials covering water supply, sanitary spaces, heating systems, and engineering supplies.</p>
+            </div>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="product-icon">🚽</div>
+                    </div>
+                    <div class="product-content">
+                        <span class="product-number">01</span>
+                        <h3>Sanitary Ware System</h3>
+                        <p>Complete sanitary solutions for residential, hotel, apartment, commercial, and public restroom applications.</p>
+                        <ul class="product-list">
+                            <li>Toilets & Wall-hung Toilets</li>
+                            <li>Washbasins & Pedestal Sinks</li>
+                            <li>Bathroom Cabinets</li>
+                            <li>Shower Enclosures</li>
+                            <li>Bathtubs</li>
+                            <li>Smart Sanitary Products</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="product-icon">🚿</div>
+                    </div>
+                    <div class="product-content">
+                        <span class="product-number">02</span>
+                        <h3>Faucets & Accessories</h3>
+                        <p>Premium taps, fixtures, and bathroom accessories for home renovation, hotels, apartments, and commercial projects.</p>
+                        <ul class="product-list">
+                            <li>Basin Faucets</li>
+                            <li>Kitchen Faucets</li>
+                            <li>Shower Heads & Sets</li>
+                            <li>Angle Valves</li>
+                            <li>Floor Drains</li>
+                            <li>Towel Racks & Bathroom Hardware</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="product-icon">🔧</div>
+                    </div>
+                    <div class="product-content">
+                        <span class="product-number">03</span>
+                        <h3>Plumbing & Piping System</h3>
+                        <p>Reliable water supply and drainage piping products for residential and engineering projects with safety focus.</p>
+                        <ul class="product-list">
+                            <li>PPR Water Pipes</li>
+                            <li>PPR Fiberglass Reinforced Pipes</li>
+                            <li>PPR Fittings</li>
+                            <li>PVC/UPVC Drainage Pipes</li>
+                            <li>Copper Pipe Systems</li>
+                            <li>Stainless Steel Fittings</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="product-icon">🔥</div>
+                    </div>
+                    <div class="product-content">
+                        <span class="product-number">04</span>
+                        <h3>Heating System</h3>
+                        <p>Heating products and complete solutions designed for Mongolia's climate with focus on stability and efficiency.</p>
+                        <ul class="product-list">
+                            <li>Steel Panel Radiators</li>
+                            <li>Radiator Accessories</li>
+                            <li>Electric Wall-mounted Boilers</li>
+                            <li>Heating Pipes</li>
+                            <li>Manifolds & Control Valves</li>
+                            <li>Underfloor Heating Accessories</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="product-icon">🏗️</div>
+                    </div>
+                    <div class="product-content">
+                        <span class="product-number">05</span>
+                        <h3>Engineering Supply</h3>
+                        <p>Comprehensive project supply solutions serving diverse construction projects from planning to completion.</p>
+                        <ul class="product-list">
+                            <li>Product Selection Support</li>
+                            <li>Project Quotation</li>
+                            <li>Sample Confirmation</li>
+                            <li>Bulk Supply</li>
+                            <li>Logistics Coordination</li>
+                            <li>After-sales Technical Support</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="product-icon">💎</div>
+                    </div>
+                    <div class="product-content">
+                        <span class="product-number">06</span>
+                        <h3>Quality Accessories</h3>
+                        <p>Essential plumbing accessories and fittings ensuring complete system integration and reliable performance.</p>
+                        <ul class="product-list">
+                            <li>Valves & Fittings</li>
+                            <li>Pipe Connectors</li>
+                            <li>Sealing Materials</li>
+                            <li>Installation Tools</li>
+                            <li>System Components</li>
+                            <li>Replacement Parts</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solutions Section -->
+    <section class="section section-dark" id="solutions">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Solutions</span>
+                <h2 class="section-title">Solutions for Mongolia</h2>
+                <p class="section-subtitle">Mongolia has special requirements for building materials, especially in winter low temperatures, heating systems, construction cycles, and after-sales maintenance.</p>
+            </div>
+            <div class="solutions-grid">
+                <div class="solution-card">
+                    <div class="solution-icon">🏠</div>
+                    <h3>Residential Buildings</h3>
+                    <p>Solutions for apartments, villas, ordinary residential decoration, and residential development projects including complete bathroom and plumbing systems.</p>
+                </div>
+                <div class="solution-card">
+                    <div class="solution-icon">🏢</div>
+                    <h3>Commercial Buildings</h3>
+                    <p>Solutions for shopping malls, hotels, office buildings, and restaurants with durable, aesthetically pleasing, easy-to-maintain products.</p>
+                </div>
+                <div class="solution-card">
+                    <div class="solution-icon">🏥</div>
+                    <h3>Public Projects</h3>
+                    <p>Solutions for schools, hospitals, public restrooms, government projects, and public facilities with emphasis on safety and durability.</p>
+                </div>
+                <div class="solution-card">
+                    <div class="solution-icon">🔥</div>
+                    <h3>Heating Projects</h3>
+                    <p>Solutions for residential heating, commercial heating, engineering heating, and renovation projects with complete radiator and pipe systems.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Section -->
+    <section class="section section-light" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Advantages</span>
+                <h2 class="section-title">Why Choose FERNAX</h2>
+                <p class="section-subtitle">What makes FERNAX the preferred choice for building materials in Mongolia.</p>
+            </div>
+            <div class="why-grid">
+                <div class="why-card">
+                    <div class="why-number">01</div>
+                    <h3>German Brand Heritage</h3>
+                    <p>Founded in Berlin, Germany in 1990, FERNAX embodies German engineering excellence. We combine German professional standards with Mongolian market requirements to deliver products better suited to local conditions.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-number">02</div>
+                    <h3>Local Market Experience</h3>
+                    <p>FERNAX understands Mongolia's climate conditions, construction methods, customer needs, and engineering procurement practices. We don't just sell products – we understand real-world applications.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-number">03</div>
+                    <h3>Complete Product System</h3>
+                    <p>From sanitary ware and fixtures to piping systems, heating solutions, and project supplies – FERNAX provides comprehensive building material solutions, reducing procurement complexity.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-number">04</div>
+                    <h3>Stable Supply Capability</h3>
+                    <p>FERNAX has established local warehouse and sales systems in Ulaanbaatar, ensuring stable supply of commonly used products for wholesale customers, retail stores, and engineering projects.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-number">05</div>
+                    <h3>Project Support</h3>
+                    <p>For project customers, FERNAX provides product selection, quotation support, sample confirmation, bulk supply, logistics coordination, and comprehensive after-sales technical support.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-number">06</div>
+                    <h3>Long-term Service</h3>
+                    <p>FERNAX values after-sales service, spare parts supply, and customer relationship maintenance. We believe building materials is not a one-time transaction but accumulation of long-term trust.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quality Section -->
+    <section class="section section-white" id="quality">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Quality Philosophy</span>
+                <h2 class="section-title">Quality Commitment</h2>
+                <p class="section-subtitle">FERNAX insists on quality as the core. We focus not only on product appearance but also on structure, materials, connection methods, sealing performance, durability, and maintenance convenience.</p>
+            </div>
+            <div class="quality-grid">
+                <div class="quality-content">
+                    <h3>Our Quality Principles</h3>
+                    <p>We aim not for the lowest price products, but for more stable, more reassuring products better suited for long-term use.</p>
+                    <ul class="quality-list">
+                        <li>
+                            <span class="quality-check">✓</span>
+                            Select stable and reliable supply systems
+                        </li>
+                        <li>
+                            <span class="quality-check">✓</span>
+                            Emphasize product testing and sample verification
+                        </li>
+                        <li>
+                            <span class="quality-check">✓</span>
+                            Focus on practical issues during installation
+                        </li>
+                        <li>
+                            <span class="quality-check">✓</span>
+                            Provide product solutions suitable for Mongolian climate
+                        </li>
+                        <li>
+                            <span class="quality-check">✓</span>
+                            Reduce customer later-stage repair costs
+                        </li>
+                        <li>
+                            <span class="quality-check">✓</span>
+                            Establish long-term product and spare parts support system
+                        </li>
+                    </ul>
+                </div>
+                <div class="quality-visual">
+                    <div class="quality-badge">
+                        <div class="quality-badge-inner">
+                            Quality<br>First<br>Since 1990
+                        </div>
+                    </div>
+                    <h4>German Engineering Standards</h4>
+                    <p>Every product meets rigorous German quality benchmarks</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cooperation Section -->
+    <section class="section section-dark" id="cooperation">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Partnership</span>
+                <h2 class="section-title">Brand Cooperation</h2>
+                <p class="section-subtitle">FERNAX welcomes long-term cooperation with excellent domestic and international factories, brands, and engineering companies.</p>
+            </div>
+            <div class="cooperation-grid">
+                <div class="coop-card">
+                    <div class="coop-icon">🌏</div>
+                    <h3>Mongolia Market Promotion</h3>
+                    <p>Leverage local market knowledge and distribution networks to effectively promote your products in the Mongolian market.</p>
+                </div>
+                <div class="coop-card">
+                    <div class="coop-icon">🏢</div>
+                    <h3>Brand Agency Cooperation</h3>
+                    <p>Establish exclusive or non-exclusive agency partnerships with clear territorial divisions and support programs.</p>
+                </div>
+                <div class="coop-card">
+                    <div class="coop-icon">📦</div>
+                    <h3>Product Channel Sales</h3>
+                    <p>Access our established distribution channels, retail networks, and project supply channels across Mongolia.</p>
+                </div>
+                <div class="coop-card">
+                    <div class="coop-icon">🏗️</div>
+                    <h3>Engineering Project Supply</h3>
+                    <p>Partner for engineering project supply with bulk orders, competitive pricing, and reliable delivery schedules.</p>
+                </div>
+                <div class="coop-card">
+                    <div class="coop-icon">📍</div>
+                    <h3>Local Warehouse Support</h3>
+                    <p>Utilize our local warehouse facilities for inventory management, reducing your logistics complexity and costs.</p>
+                </div>
+                <div class="coop-card">
+                    <div class="coop-icon">🔧</div>
+                    <h3>OEM / ODM Cooperation</h3>
+                    <p>Custom product development and manufacturing partnerships to meet specific market requirements and specifications.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision Section -->
+    <section class="section section-white" id="vision">
+        <div class="container">
+            <div class="vision-content">
+                <span class="section-label">Our Vision</span>
+                <h2 class="section-title">Company Vision</h2>
+                <p class="vision-quote">
+                    FERNAX's vision is to become a <span>trustworthy comprehensive brand</span> in Mongolia's building materials industry. We aim to provide more reliable building material solutions for Mongolia's construction industry, renovation industry, engineering projects, and home users through professional product systems, stable supply capabilities, local services, and long-term market commitment.
+                </p>
+                <div class="vision-tagline">FERNAX — German Brand Heritage, Reliable Building Materials Solutions for Mongolia</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-light" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Contact Us</span>
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Partner with FERNAX for reliable building materials solutions in Mongolia.</p>
+            </div>
+            <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 30px; max-width: 1200px; margin: 0 auto;">
+                <div class="about-card" style="text-align: center;">
+                    <div class="about-icon" style="margin-bottom: 20px;">📍</div>
+                    <h3>Address</h3>
+                    <p style="margin-top: 15px;">Ulaanbaatar, Mongolia<br>Local Sales & Service Center</p>
+                </div>
+                <div class="about-card" style="text-align: center;">
+                    <div class="about-icon" style="margin-bottom: 20px;">📧</div>
+                    <h3>Email</h3>
+                    <p style="margin-top: 15px;">fernax1990@gmail.com<br>630667730@qq.com</p>
+                </div>
+                <div class="about-card" style="text-align: center;">
+                    <div class="about-icon" style="margin-bottom: 20px;">📞</div>
+                    <h3>Phone</h3>
+                    <p style="margin-top: 15px;">+976-95608888<br>+86-15604791794</p>
+                </div>
+                <div class="about-card" style="text-align: center;">
+                    <div class="about-icon" style="margin-bottom: 20px;">💬</div>
+                    <h3 style="cursor: pointer; color: #0055A4; text-decoration: underline;" onclick="openWeChatModal()">WeChat</h3>
+                    <div style="margin-top: 15px; font-size: 14px; color: #666;">Click to view QR code</div>
+                </div>
+            </div>
+
+            <!-- WeChat Modal -->
+            <div id="wechatModal" style="display: none; position: fixed; z-index: 10000; left: 0; top: 0; width: 100%; height: 100%; overflow: auto; background-color: rgba(0,0,0,0.9);">
+                <div style="position: relative; margin: 10% auto; padding: 20px; width: 80%; max-width: 500px;">
+                    <span onclick="closeWeChatModal()" style="position: absolute; top: 10px; right: 20px; color: #f1f1f1; font-size: 40px; font-weight: bold; cursor: pointer;">&times;</span>
+                    <img src="wechat.jpg" alt="WeChat QR Code" style="width: 100%; height: auto; border-radius: 10px;">
+                    <div style="text-align: center; margin-top: 20px; color: white; font-size: 18px;">Scan QR Code to add WeChat</div>
+                </div>
+            </div>
+
+            <script>
+                function openWeChatModal() {
+                    document.getElementById('wechatModal').style.display = 'block';
+                }
+                
+                function closeWeChatModal() {
+                    document.getElementById('wechatModal').style.display = 'none';
+                }
+                
+                // Close modal when clicking outside
+                window.onclick = function(event) {
+                    var modal = document.getElementById('wechatModal');
+                    if (event.target == modal) {
+                        modal.style.display = 'none';
+                    }
+                }
+            </script>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <img src="avatar.png" alt="FERNAX Logo" class="logo-icon">
+                </a>
+                <p>German Brand Heritage Since 1990. Reliable building materials, sanitary ware, heating and plumbing solutions for Mongolia.</p>
+                <div class="footer-social">
+                    <a href="https://www.facebook.com/share/1EN1PDhSGh/?mibextid=wwXIfr" target="_blank">f</a>
+                    <a href="#">in</a>
+                    <a href="#">IG</a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h4>Products</h4>
+                <ul>
+                    <li><a href="#">Sanitary Ware</a></li>
+                    <li><a href="#">Faucets & Accessories</a></li>
+                    <li><a href="#">Plumbing & Piping</a></li>
+                    <li><a href="#">Heating Systems</a></li>
+                    <li><a href="#">Engineering Supply</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Solutions</h4>
+                <ul>
+                    <li><a href="#">Residential Buildings</a></li>
+                    <li><a href="#">Commercial Buildings</a></li>
+                    <li><a href="#">Public Projects</a></li>
+                    <li><a href="#">Heating Projects</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="#">About FERNAX</a></li>
+                    <li><a href="#">Our History</a></li>
+                    <li><a href="#">Quality Policy</a></li>
+                    <li><a href="#">Cooperation</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2024 FERNAX. All Rights Reserved. German Brand Heritage Since 1990.</p>
+            <div class="footer-bottom-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Sitemap</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        function toggleMenu() {
+            document.getElementById('navMenu').classList.toggle('active');
+        }
+
+        // Smooth scroll for navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                    // Close mobile menu if open
+                    document.getElementById('navMenu').classList.remove('active');
+                }
+            });
+        });
+
+        // Navigation background on scroll
+        window.addEventListener('scroll', function() {
+            const nav = document.querySelector('.nav');
+            if (window.scrollY > 50) {
+                nav.style.background = 'rgba(255, 255, 255, 0.98)';
+                nav.style.boxShadow = '0 2px 30px rgba(0,0,0,0.1)';
+            } else {
+                nav.style.background = 'white';
+                nav.style.boxShadow = '0 2px 20px rgba(0,0,0,0.08)';
+            }
+        });
+
+        // Intersection Observer for animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry, index) => {
+                if (entry.isIntersecting) {
+                    // Staggered animation delay based on index
+                    setTimeout(() => {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }, index * 100);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.about-card, .mission-card, .product-card, .solution-card, .why-card, .coop-card').forEach((el, index) => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'opacity 0.8s cubic-bezier(0.4, 0, 0.2, 1), transform 0.8s cubic-bezier(0.4, 0, 0.2, 1)';
+            el.style.transitionDelay = `${index * 0.1}s`;
+            observer.observe(el);
+        });
+
+        // Add scroll animation for hero section
+        window.addEventListener('scroll', function() {
+            const scrolled = window.pageYOffset;
+            const hero = document.querySelector('.hero');
+            const rate = scrolled * -0.5;
+            
+            if (hero) {
+                hero.style.transform = `translateY(${rate}px)`;
+            }
+        });
+    </script>
+</body>
+</html>
